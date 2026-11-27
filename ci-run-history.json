@@ -1,0 +1,785 @@
+{
+  "repository": "orders-service",
+  "workflow": ".github/workflows/ci.yml",
+  "exportedWith": "gh run list --workflow ci.yml --limit 30 --json databaseId,headBranch,event,createdAt,conclusion + gh run view --json jobs --log-failed",
+  "runs": [
+    {
+      "databaseId": 11873640210,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "push",
+      "createdAt": "2026-11-02T09:05:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 105
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 106
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 124
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640247,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "pull_request",
+      "createdAt": "2026-11-03T06:12:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "failure",
+          "durationSeconds": 137,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "failure",
+          "durationSeconds": 126,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 120
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640284,
+      "workflowName": "CI",
+      "headBranch": "fix/cancel-refund",
+      "event": "pull_request",
+      "createdAt": "2026-11-04T01:55:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 92
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 140
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 102
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640321,
+      "workflowName": "CI",
+      "headBranch": "fix/cancel-refund",
+      "event": "push",
+      "createdAt": "2026-11-04T14:09:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 105
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 140
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "failure",
+          "durationSeconds": 113,
+          "failureSignature": "ECONNREFUSED",
+          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640358,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "push",
+      "createdAt": "2026-11-05T07:54:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 114
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "failure",
+          "durationSeconds": 130,
+          "failureSignature": "ECONNREFUSED",
+          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "failure",
+          "durationSeconds": 94,
+          "failureSignature": "STOCK_RACE",
+          "logExcerpt": "orders > creates a pending order and reserves stock\n    expect(received).toBe(expected)\n    Expected: 7\n    Received: 2\n  at tests/orders.test.ts:10:42"
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640395,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-06T01:05:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 127
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 110
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "failure",
+          "durationSeconds": 132,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640432,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-06T16:45:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 96
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 94
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 134
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640469,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-07T08:54:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 106
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 98
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 116
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640506,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "push",
+      "createdAt": "2026-11-08T06:53:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 115
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 102
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 115
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640543,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-08T23:17:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 136
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "failure",
+          "durationSeconds": 135,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 130
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640580,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "push",
+      "createdAt": "2026-11-09T16:15:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 102
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "failure",
+          "durationSeconds": 121,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 132
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640617,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-10T09:20:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 141
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 141
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "failure",
+          "durationSeconds": 95,
+          "failureSignature": "ECONNREFUSED",
+          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640654,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "push",
+      "createdAt": "2026-11-11T00:17:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 96
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 105
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 128
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640691,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-11T19:31:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 117
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 133
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 121
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640728,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-12T08:15:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 139
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 127
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 126
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640765,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "push",
+      "createdAt": "2026-11-13T04:27:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 129
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 117
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 115
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640802,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "push",
+      "createdAt": "2026-11-13T21:31:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 97
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 140
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 95
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640839,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-14T15:10:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 135
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 119
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 130
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640876,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-15T06:38:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "failure",
+          "durationSeconds": 121,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 127
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 92
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640913,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "push",
+      "createdAt": "2026-11-16T00:48:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 109
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 141
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 133
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640950,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-16T15:27:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 102
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 121
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 92
+        }
+      ]
+    },
+    {
+      "databaseId": 11873640987,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-17T12:11:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 124
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 98
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 132
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641024,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-18T03:38:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 104
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 101
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 115
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641061,
+      "workflowName": "CI",
+      "headBranch": "fix/cancel-refund",
+      "event": "push",
+      "createdAt": "2026-11-18T22:59:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "failure",
+          "durationSeconds": 125,
+          "failureSignature": "TRUNCATE_RACE",
+          "logExcerpt": "inventory > restores stock when an order is cancelled\n    error: insert or update on table \"orders\" violates foreign key constraint \"orders_sku_fkey\"\n  at src/orders.ts:37:19"
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 130
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 112
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641098,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "push",
+      "createdAt": "2026-11-19T09:59:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 115
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 111
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 107
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641135,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "push",
+      "createdAt": "2026-11-20T06:05:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "failure",
+          "durationSeconds": 97,
+          "failureSignature": "STOCK_RACE",
+          "logExcerpt": "orders > creates a pending order and reserves stock\n    expect(received).toBe(expected)\n    Expected: 7\n    Received: 2\n  at tests/orders.test.ts:10:42"
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 96
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 140
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641172,
+      "workflowName": "CI",
+      "headBranch": "feat/bulk-orders",
+      "event": "pull_request",
+      "createdAt": "2026-11-20T20:42:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 122
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 127
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 102
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641209,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-21T18:38:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "failure",
+          "durationSeconds": 119,
+          "failureSignature": "REDIS_FLUSH",
+          "logExcerpt": "pending-count cache > caches the pending count after an order is placed\n    Expected: 1\n    Received: null\n  at tests/cache.test.ts:12:58"
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 126
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 140
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641246,
+      "workflowName": "CI",
+      "headBranch": "chore/deps",
+      "event": "pull_request",
+      "createdAt": "2026-11-22T07:25:00Z",
+      "conclusion": "failure",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 134
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 133
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "failure",
+          "durationSeconds": 115,
+          "failureSignature": "STALE_ROW_COUNT",
+          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
+        }
+      ]
+    },
+    {
+      "databaseId": 11873641283,
+      "workflowName": "CI",
+      "headBranch": "main",
+      "event": "pull_request",
+      "createdAt": "2026-11-22T22:15:00Z",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "name": "test (node 18)",
+          "conclusion": "success",
+          "durationSeconds": 106
+        },
+        {
+          "name": "test (node 20)",
+          "conclusion": "success",
+          "durationSeconds": 96
+        },
+        {
+          "name": "test (node 22)",
+          "conclusion": "success",
+          "durationSeconds": 113
+        }
+      ]
+    }
+  ]
+}
