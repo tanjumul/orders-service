@@ -1,783 +1,995 @@
 {
-  "repository": "orders-service",
+  "repository": "tanjumul/orders-service",
   "workflow": ".github/workflows/ci.yml",
-  "exportedWith": "gh run list --workflow ci.yml --limit 30 --json databaseId,headBranch,event,createdAt,conclusion + gh run view --json jobs --log-failed",
+  "exportedFrom": "GitHub REST API: /actions/runs and /actions/runs/{id}/jobs",
   "runs": [
     {
-      "databaseId": 11873640210,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "push",
-      "createdAt": "2026-11-02T09:05:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 105
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 106
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 124
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640247,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "pull_request",
-      "createdAt": "2026-11-03T06:12:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "failure",
-          "durationSeconds": 137,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "failure",
-          "durationSeconds": 126,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 120
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640284,
-      "workflowName": "CI",
-      "headBranch": "fix/cancel-refund",
-      "event": "pull_request",
-      "createdAt": "2026-11-04T01:55:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 92
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 140
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 102
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640321,
-      "workflowName": "CI",
-      "headBranch": "fix/cancel-refund",
-      "event": "push",
-      "createdAt": "2026-11-04T14:09:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 105
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 140
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "failure",
-          "durationSeconds": 113,
-          "failureSignature": "ECONNREFUSED",
-          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640358,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "push",
-      "createdAt": "2026-11-05T07:54:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 114
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "failure",
-          "durationSeconds": 130,
-          "failureSignature": "ECONNREFUSED",
-          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "failure",
-          "durationSeconds": 94,
-          "failureSignature": "STOCK_RACE",
-          "logExcerpt": "orders > creates a pending order and reserves stock\n    expect(received).toBe(expected)\n    Expected: 7\n    Received: 2\n  at tests/orders.test.ts:10:42"
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640395,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-06T01:05:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 127
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 110
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "failure",
-          "durationSeconds": 132,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640432,
-      "workflowName": "CI",
+      "databaseId": 46037375144,
+      "number": 30,
+      "headSha": "bbbd22b",
       "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-06T16:45:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 96
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 94
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 134
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640469,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-07T08:54:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 106
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 98
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 116
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640506,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "push",
-      "createdAt": "2026-11-08T06:53:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 115
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 102
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 115
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640543,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-08T23:17:00Z",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:53:29Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037375144",
       "jobs": [
         {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 136
+          "databaseId": 140636097683,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 41,
+          "failedStep": null
         },
         {
-          "name": "test (node 20)",
+          "databaseId": 140636097204,
+          "name": "test (20)",
           "conclusion": "failure",
-          "durationSeconds": 135,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         },
         {
-          "name": "test (node 22)",
+          "databaseId": 140636097564,
+          "name": "test (22)",
           "conclusion": "success",
-          "durationSeconds": 130
+          "durationSeconds": 32,
+          "failedStep": null
         }
       ]
     },
     {
-      "databaseId": 11873640580,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "push",
-      "createdAt": "2026-11-09T16:15:00Z",
+      "databaseId": 46037361267,
+      "number": 29,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:53:23Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037361267",
       "jobs": [
         {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 102
+          "databaseId": 140636050760,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         },
         {
-          "name": "test (node 20)",
+          "databaseId": 140636051045,
+          "name": "test (20)",
           "conclusion": "failure",
-          "durationSeconds": 121,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
+          "durationSeconds": 34,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         },
         {
-          "name": "test (node 22)",
+          "databaseId": 140636050953,
+          "name": "test (22)",
           "conclusion": "success",
-          "durationSeconds": 132
+          "durationSeconds": 32,
+          "failedStep": null
         }
       ]
     },
     {
-      "databaseId": 11873640617,
-      "workflowName": "CI",
+      "databaseId": 46037346924,
+      "number": 28,
+      "headSha": "bbbd22b",
       "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-10T09:20:00Z",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:53:16Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037346924",
       "jobs": [
         {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 141
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 141
-        },
-        {
-          "name": "test (node 22)",
+          "databaseId": 140636001465,
+          "name": "test (18)",
           "conclusion": "failure",
-          "durationSeconds": 95,
-          "failureSignature": "ECONNREFUSED",
-          "logExcerpt": "Error: connect ECONNREFUSED 127.0.0.1:5432\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1607:16)\n  at tests/setup.ts:5:3 (beforeAll -> migrate)"
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140636001722,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140636001890,
+          "name": "test (22)",
+          "conclusion": "success",
+          "durationSeconds": 32,
+          "failedStep": null
         }
       ]
     },
     {
-      "databaseId": 11873640654,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "push",
-      "createdAt": "2026-11-11T00:17:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 96
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 105
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 128
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640691,
-      "workflowName": "CI",
+      "databaseId": 46037280843,
+      "number": 27,
+      "headSha": "bbbd22b",
       "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-11T19:31:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 117
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 133
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 121
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640728,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-12T08:15:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 139
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 127
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 126
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640765,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "push",
-      "createdAt": "2026-11-13T04:27:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 129
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 117
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 115
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640802,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "push",
-      "createdAt": "2026-11-13T21:31:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 97
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 140
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 95
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640839,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-14T15:10:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 135
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 119
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 130
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640876,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-15T06:38:00Z",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:46Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037280843",
       "jobs": [
         {
-          "name": "test (node 18)",
+          "databaseId": 140635777125,
+          "name": "test (18)",
+          "conclusion": "success",
+          "durationSeconds": 32,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635777505,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635777549,
+          "name": "test (22)",
           "conclusion": "failure",
-          "durationSeconds": 121,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "inventory > has no pending orders after cancellation\n    expect(received).toBe(expected)\n    Expected: 0\n    Received: 1\n  at tests/inventory.test.ts:16:35"
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 127
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 92
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         }
       ]
     },
     {
-      "databaseId": 11873640913,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "push",
-      "createdAt": "2026-11-16T00:48:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 109
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 141
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 133
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640950,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-16T15:27:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 102
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 121
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 92
-        }
-      ]
-    },
-    {
-      "databaseId": 11873640987,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-17T12:11:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 124
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 98
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 132
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641024,
-      "workflowName": "CI",
+      "databaseId": 46037271675,
+      "number": 26,
+      "headSha": "bbbd22b",
       "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-18T03:38:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 104
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 101
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 115
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641061,
-      "workflowName": "CI",
-      "headBranch": "fix/cancel-refund",
-      "event": "push",
-      "createdAt": "2026-11-18T22:59:00Z",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:42Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037271675",
       "jobs": [
         {
-          "name": "test (node 18)",
+          "databaseId": 140635749091,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 38,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635748800,
+          "name": "test (20)",
           "conclusion": "failure",
-          "durationSeconds": 125,
-          "failureSignature": "TRUNCATE_RACE",
-          "logExcerpt": "inventory > restores stock when an order is cancelled\n    error: insert or update on table \"orders\" violates foreign key constraint \"orders_sku_fkey\"\n  at src/orders.ts:37:19"
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         },
         {
-          "name": "test (node 20)",
+          "databaseId": 140635749183,
+          "name": "test (22)",
           "conclusion": "success",
-          "durationSeconds": 130
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 112
+          "durationSeconds": 31,
+          "failedStep": null
         }
       ]
     },
     {
-      "databaseId": 11873641098,
-      "workflowName": "CI",
+      "databaseId": 46037258179,
+      "number": 25,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:36Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037258179",
+      "jobs": [
+        {
+          "databaseId": 140635698584,
+          "name": "test (18)",
+          "conclusion": "failure",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635698886,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 42,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635698905,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037244527,
+      "number": 24,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:29Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037244527",
+      "jobs": [
+        {
+          "databaseId": 140635648961,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 37,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635649219,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635649300,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037232441,
+      "number": 23,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:24Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037232441",
+      "jobs": [
+        {
+          "databaseId": 140635610315,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635610580,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635610100,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037218596,
+      "number": 22,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:52:18Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037218596",
+      "jobs": [
+        {
+          "databaseId": 140635563819,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635564263,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635564332,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 31,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037142800,
+      "number": 21,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:51:45Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037142800",
+      "jobs": [
+        {
+          "databaseId": 140635307050,
+          "name": "test (18)",
+          "conclusion": "failure",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635306761,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635307016,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": null
+        }
+      ]
+    },
+    {
+      "databaseId": 46037111378,
+      "number": 20,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:51:30Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037111378",
+      "jobs": [
+        {
+          "databaseId": 140635198299,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 33,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635198406,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635198489,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037086145,
+      "number": 19,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:51:19Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037086145",
+      "jobs": [
+        {
+          "databaseId": 140635112948,
+          "name": "test (18)",
+          "conclusion": "failure",
+          "durationSeconds": 31,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635112828,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140635112470,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037072716,
+      "number": 18,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:51:13Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037072716",
+      "jobs": [
+        {
+          "databaseId": 140635067928,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 37,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635068301,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 37,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140635068289,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 28,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037050329,
+      "number": 17,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:51:04Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037050329",
+      "jobs": [
+        {
+          "databaseId": 140634993638,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 32,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634993070,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634993577,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 27,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037032230,
+      "number": 16,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:50:56Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037032230",
+      "jobs": [
+        {
+          "databaseId": 140634934186,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 37,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634933898,
+          "name": "test (20)",
+          "conclusion": "failure",
+          "durationSeconds": 36,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634934287,
+          "name": "test (22)",
+          "conclusion": "success",
+          "durationSeconds": 32,
+          "failedStep": null
+        }
+      ]
+    },
+    {
+      "databaseId": 46037017403,
+      "number": 15,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:50:49Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037017403",
+      "jobs": [
+        {
+          "databaseId": 140634879777,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634880066,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634880092,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 30,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46037001118,
+      "number": 14,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:50:42Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46037001118",
+      "jobs": [
+        {
+          "databaseId": 140634822480,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634822177,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634822473,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 31,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036967220,
+      "number": 13,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:50:27Z",
+      "conclusion": "success",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036967220",
+      "jobs": [
+        {
+          "databaseId": 140634706342,
+          "name": "test (18)",
+          "conclusion": "success",
+          "durationSeconds": 37,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634706943,
+          "name": "test (20)",
+          "conclusion": "success",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634706796,
+          "name": "test (22)",
+          "conclusion": "success",
+          "durationSeconds": 32,
+          "failedStep": null
+        }
+      ]
+    },
+    {
+      "databaseId": 46036921709,
+      "number": 12,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:50:09Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036921709",
+      "jobs": [
+        {
+          "databaseId": 140634560228,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634560193,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634559769,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036887500,
+      "number": 11,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:54Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036887500",
+      "jobs": [
+        {
+          "databaseId": 140634445685,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634445576,
+          "name": "test (20)",
+          "conclusion": "failure",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634445178,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036873704,
+      "number": 10,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:48Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036873704",
+      "jobs": [
+        {
+          "databaseId": 140634395958,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634395622,
+          "name": "test (20)",
+          "conclusion": "failure",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634395921,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036858415,
+      "number": 9,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:42Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036858415",
+      "jobs": [
+        {
+          "databaseId": 140634344777,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 37,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634344837,
+          "name": "test (20)",
+          "conclusion": "failure",
+          "durationSeconds": 33,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634344434,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 40,
+          "failedStep": null
+        }
+      ]
+    },
+    {
+      "databaseId": 46036847383,
+      "number": 8,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:37Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036847383",
+      "jobs": [
+        {
+          "databaseId": 140634306330,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634306650,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634306760,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 37,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036832166,
+      "number": 7,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:29Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036832166",
+      "jobs": [
+        {
+          "databaseId": 140634254468,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 39,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634253907,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634254370,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036803242,
+      "number": 6,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:16Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036803242",
+      "jobs": [
+        {
+          "databaseId": 140634152667,
+          "name": "test (18)",
+          "conclusion": "failure",
+          "durationSeconds": 32,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634152012,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140634152486,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": null
+        }
+      ]
+    },
+    {
+      "databaseId": 46036771754,
+      "number": 5,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:49:03Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036771754",
+      "jobs": [
+        {
+          "databaseId": 140634047327,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 34,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634046975,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140634047472,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036734835,
+      "number": 4,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:48:46Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036734835",
+      "jobs": [
+        {
+          "databaseId": 140633924104,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 31,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140633924186,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 33,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140633923682,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036693352,
+      "number": 3,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:48:28Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036693352",
+      "jobs": [
+        {
+          "databaseId": 140633794570,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 29,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140633794633,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 36,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140633794356,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 27,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46036649555,
+      "number": 2,
+      "headSha": "bbbd22b",
+      "headBranch": "main",
+      "event": "workflow_dispatch",
+      "createdAt": "2026-11-27T16:48:09Z",
+      "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46036649555",
+      "jobs": [
+        {
+          "databaseId": 140633634724,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140633634973,
+          "name": "test (20)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": null
+        },
+        {
+          "databaseId": 140633635021,
+          "name": "test (22)",
+          "conclusion": "failure",
+          "durationSeconds": 28,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        }
+      ]
+    },
+    {
+      "databaseId": 46035819640,
+      "number": 1,
+      "headSha": "bbbd22b",
       "headBranch": "main",
       "event": "push",
-      "createdAt": "2026-11-19T09:59:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 115
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 111
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 107
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641135,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "push",
-      "createdAt": "2026-11-20T06:05:00Z",
+      "createdAt": "2026-11-27T16:42:09Z",
       "conclusion": "failure",
+      "url": "https://github.com/tanjumul/orders-service/actions/runs/46035819640",
       "jobs": [
         {
-          "name": "test (node 18)",
+          "databaseId": 140630829795,
+          "name": "test (18)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
+        },
+        {
+          "databaseId": 140630829036,
+          "name": "test (20)",
           "conclusion": "failure",
-          "durationSeconds": 97,
-          "failureSignature": "STOCK_RACE",
-          "logExcerpt": "orders > creates a pending order and reserves stock\n    expect(received).toBe(expected)\n    Expected: 7\n    Received: 2\n  at tests/orders.test.ts:10:42"
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         },
         {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 96
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 140
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641172,
-      "workflowName": "CI",
-      "headBranch": "feat/bulk-orders",
-      "event": "pull_request",
-      "createdAt": "2026-11-20T20:42:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 122
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 127
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 102
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641209,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-21T18:38:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "failure",
-          "durationSeconds": 119,
-          "failureSignature": "REDIS_FLUSH",
-          "logExcerpt": "pending-count cache > caches the pending count after an order is placed\n    Expected: 1\n    Received: null\n  at tests/cache.test.ts:12:58"
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 126
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 140
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641246,
-      "workflowName": "CI",
-      "headBranch": "chore/deps",
-      "event": "pull_request",
-      "createdAt": "2026-11-22T07:25:00Z",
-      "conclusion": "failure",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 134
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 133
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "failure",
-          "durationSeconds": 115,
-          "failureSignature": "STALE_ROW_COUNT",
-          "logExcerpt": "orders > counts exactly one pending order in the system\n    expect(received).toBe(expected)\n    Expected: 1\n    Received: 2\n  at tests/orders.test.ts:15:35"
-        }
-      ]
-    },
-    {
-      "databaseId": 11873641283,
-      "workflowName": "CI",
-      "headBranch": "main",
-      "event": "pull_request",
-      "createdAt": "2026-11-22T22:15:00Z",
-      "conclusion": "success",
-      "jobs": [
-        {
-          "name": "test (node 18)",
-          "conclusion": "success",
-          "durationSeconds": 106
-        },
-        {
-          "name": "test (node 20)",
-          "conclusion": "success",
-          "durationSeconds": 96
-        },
-        {
-          "name": "test (node 22)",
-          "conclusion": "success",
-          "durationSeconds": 113
+          "databaseId": 140630829436,
+          "name": "test (22)",
+          "conclusion": "cancelled",
+          "durationSeconds": 35,
+          "failedStep": "Run npm test -- --maxWorkers=4"
         }
       ]
     }
