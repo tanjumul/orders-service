@@ -1,9 +1,8 @@
 import { createOrder, setStock } from '../src/orders';
-import { getCachedPendingCount, getRedis } from '../src/cache';
+import { getCachedPendingCount } from '../src/cache';
 
 describe('pending-count cache', () => {
   beforeAll(async () => {
-    await getRedis().flushall();
     await setStock('SKU-200', 20);
   });
 
