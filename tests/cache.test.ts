@@ -3,7 +3,7 @@ import { getCachedPendingCount, getRedis } from '../src/cache';
 
 describe('pending-count cache', () => {
   beforeAll(async () => {
-    await getRedis().flushall();
+    await getRedis().del('orders:pending:cust-3'); 
     await setStock('SKU-200', 20);
   });
 

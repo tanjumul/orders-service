@@ -2,7 +2,7 @@ import { createOrder, countPending, setStock, getStock, OutOfStockError } from '
 
 describe('orders', () => {
   beforeAll(async () => {
-    await setStock('SKU-100', 10);
+    await setStock('SKU-100', 5);
   });
 
   it('creates a pending order and reserves stock', async () => {
